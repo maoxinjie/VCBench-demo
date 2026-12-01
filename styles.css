@@ -97,7 +97,6 @@ button {
   padding: 1rem 0;
 }
 
-.brand-kicker,
 .section-kicker,
 .label {
   font-size: 0.74rem;
@@ -107,16 +106,41 @@ button {
   color: #6b7280;
 }
 
-.brand-title {
-  margin: 0.3rem 0 0;
-  max-width: 44rem;
-  font-family: "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
-  font-size: clamp(1.2rem, 1rem + 1vw, 2rem);
+.brand {
+  min-width: 0;
+}
+
+.brand-wordmark {
+  display: inline-block;
+  color: #0f5d57;
+  font-size: 1.6rem;
+  font-weight: 700;
   line-height: 1.05;
+  letter-spacing: -0.04em;
+}
+
+.brand-wordmark:hover {
+  color: var(--accent);
+}
+
+.brand-wordmark:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  border-radius: 4px;
+}
+
+.brand-title {
+  margin: 0.35rem 0 0;
+  max-width: 40rem;
+  color: var(--muted);
+  font-family: "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
+  font-size: 0.94rem;
+  line-height: 1.35;
 }
 
 .nav {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 1.1rem;
   color: var(--muted);
@@ -132,6 +156,7 @@ button {
 
 .menu-toggle {
   display: none;
+  flex-shrink: 0;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.7);
   border-radius: 999px;
@@ -170,13 +195,33 @@ button {
   font-weight: 600;
 }
 
-.hero h2,
+.hero-title,
 .section-title {
   margin: 1rem 0 0;
   font-family: "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif;
   font-size: clamp(2.4rem, 1.4rem + 3vw, 4.8rem);
   line-height: 0.95;
   letter-spacing: -0.03em;
+}
+
+.hero-brand {
+  display: block;
+  color: #0f5d57;
+  font-family: "Avenir Next", "Segoe UI", "PingFang SC", "Hiragino Sans GB", sans-serif;
+  font-size: clamp(3.8rem, 2rem + 5vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+
+.hero-subtitle {
+  display: block;
+  max-width: 24em;
+  margin-top: 0.85rem;
+  font-size: clamp(1.8rem, 1.25rem + 2vw, 2.7rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
 }
 
 .section-title {
@@ -1124,7 +1169,6 @@ button {
     min-width: 5.6rem;
   }
 
-  .hero h2,
   .section-title {
     line-height: 1;
   }
@@ -1233,3 +1277,4 @@ button {
     max-height: 55vh;
   }
 }
+

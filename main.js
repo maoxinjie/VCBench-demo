@@ -532,9 +532,9 @@ function renderApp() {
     <div class="site-shell">
       <header class="topbar">
         <div class="container topbar-inner">
-          <div>
-            <div class="brand-kicker">VCBench</div>
-            <h1 class="brand-title">Benchmarking Virtual Cell Models for In-the-Wild Perturbation Response</h1>
+          <div class="brand">
+            <a class="brand-wordmark" href="#overview" aria-label="VCBench home">VCBench</a>
+            <p class="brand-title">Benchmarking Virtual Cell Models for In-the-Wild Perturbation Response</p>
           </div>
           <nav class="nav" aria-label="Primary">
             <a href="#overview">Overview</a>
@@ -556,7 +556,10 @@ function renderApp() {
           <div class="container">
             <div class="hero-copy-wrap">
               <div class="eyebrow">Benchmark Overview</div>
-              <h2>Benchmarking virtual cell models for in-the-wild perturbation response</h2>
+              <h1 class="hero-title">
+                <span class="hero-brand">VCBench</span>
+                <span class="hero-subtitle">Benchmarking virtual cell models for in-the-wild perturbation response</span>
+              </h1>
               <p class="hero-copy">
                 VCBench tests how models predict transcriptional responses when the cell background,
                 perturbation or study was held out. It measures how much training support remains
@@ -859,3 +862,4 @@ function closeModal() {
 
 renderApp();
 attachEvents();
+
